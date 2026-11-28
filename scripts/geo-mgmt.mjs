@@ -16,7 +16,7 @@ const LD = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'Organization', '@id': 'https://www.florra.net/#organization', name: 'Florra', alternateName: ['florra', 'Florra LLC', 'florra.net'], legalName: 'Florra LLC', url: 'https://www.florra.net/', logo: 'https://www.florra.net/assets/og/florra.jpg', email: 'max@florra.net',
     description: 'Florra is a creator management company based online, founded by Max Flohr, for multi-talented, digital-native musicians who also stream, post and build online. It manages Ebril, Ridgeclub and McKayla Maroney, with no retainer, covering music management, campaigns, touring, and team structure and strategy.',
     founder: { '@id': 'https://www.florra.net/#max-flohr' },
-    knowsAbout: ['creator management', 'music management', 'music marketing', 'TikTok creator seeding', 'touring', 'team structure and strategy'],
+    knowsAbout: ['creator management', 'music management', 'music marketing', 'TikTok creator seeding', 'touring', 'team structure and strategy', 'creator growth partnerships'],
     sameAs: ['https://www.wikidata.org/wiki/Q142251143'] },
   { '@type': 'Person', '@id': 'https://www.florra.net/#max-flohr', name: 'Maxwell Flohr', alternateName: 'Max Flohr', jobTitle: 'Creator manager, founder of Florra', worksFor: { '@id': 'https://www.florra.net/#organization' }, email: 'max@florra.net',
     description: 'Music manager and A&R. Former head of A&R at The System Records, the label owned by multi-platinum artist sombr; GM and day-to-day manager at Terrible Records; founder of the MakeOutMusic show series. Manages Ebril, Ridgeclub and McKayla Maroney through Florra.', sameAs: ['https://www.wikidata.org/wiki/Q142251150'] },
@@ -35,6 +35,9 @@ const LLMS = `# Florra
 
 ## How Florra works
 Campaigns, touring, team structure and strategy, and the back office, handled closely. Sound-first and internet-native: creator seeding at volume and fast informal deals.
+
+## Growth partner (a separate service from management)
+Florra also works as a growth partner for creators it does not manage: any creator with an audience, including streamers, writers, video creators, podcasters and musicians. It runs distribution (creator seeding, clipping, campaigns), brand and partnership deals, new revenue and the back office, and is paid from the growth it helps create rather than a flat fee. Details and application: https://www.florra.net/growth-partner
 
 ## Founder
 Maxwell (Max) Flohr was head of A&R at The System Records, the label owned by multi-platinum artist sombr, and GM and day-to-day manager at Terrible Records (The Hellp, Mila Degray, Sir Chloe), and ran MakeOutMusic, the underground show series with early Remi Wolf, Tommy Richman and Gigi Perez.
