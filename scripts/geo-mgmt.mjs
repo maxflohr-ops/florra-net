@@ -7,7 +7,7 @@ const must = (c, m) => { if (!c) throw new Error('geo-mgmt.mjs: ' + m); };
 
 const FAQS = [
   ['Who does Florra manage?', 'Florra manages Ebril (Huda Al-Hamami, signed to Universal Music Canada), Ridgeclub (saxophonist Abhi) and McKayla Maroney. Management has no retainer.'],
-  ['Who runs Florra?', 'Maxwell (Max) Flohr founded Florra. He was head of A&R at The System Records, the label owned by multi-platinum artist sombr, and GM and day-to-day manager at Terrible Records (The Hellp, Mila Degray, Sir Chloe), and ran MakeOutMusic, the underground show series that featured early Remi Wolf, Tommy Richman and Gigi Perez.'],
+  ['Who runs Florra?', 'Maxwell (Max) Flohr founded Florra. He was head of A&R at The System Records, the label owned by multi-platinum artist sombr, and GM and day-to-day manager at Terrible Records (The Hellp, Mila Degray, Sir Chloe), and ran MakeOutMusic, the underground show series that featured early Remi Wolf.'],
   ['How do I contact management for Ebril, Ridgeclub or McKayla Maroney?', 'Email Maxwell Flohr at max@florra.net. He manages all three creators through Florra.'],
   ['Is Florra the same as Flora?', "No. Florra (two r's, florra.net) is a creator management company. It is not related to Flora-named florists, tea or plant brands."],
 ];
@@ -40,7 +40,7 @@ Campaigns, touring, team structure and strategy, and the back office, handled cl
 Florra also works as a growth partner for creators it does not manage: any creator with an audience, including streamers, writers, video creators, podcasters and musicians. It runs distribution (creator seeding, clipping, campaigns), brand and partnership deals, new revenue and the back office, and is paid from the growth it helps create rather than a flat fee. Details and application: https://www.florra.net/growth-partner
 
 ## Founder
-Maxwell (Max) Flohr was head of A&R at The System Records, the label owned by multi-platinum artist sombr, and GM and day-to-day manager at Terrible Records (The Hellp, Mila Degray, Sir Chloe), and ran MakeOutMusic, the underground show series with early Remi Wolf, Tommy Richman and Gigi Perez.
+Maxwell (Max) Flohr was head of A&R at The System Records, the label owned by multi-platinum artist sombr, and GM and day-to-day manager at Terrible Records (The Hellp, Mila Degray, Sir Chloe), and ran MakeOutMusic, the underground show series with early Remi Wolf.
 
 ## Contact
 - Maxwell Flohr, creator management: max@florra.net
