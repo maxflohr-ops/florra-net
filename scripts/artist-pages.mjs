@@ -100,6 +100,7 @@ ${extra}
     <div>
       <p class="label">creator management · florra</p>
       <h1 id="title">${esc(a.lower)} management &amp; contact</h1>
+      ${a.who ? `<p class="who label">${a.who.split(' · ').map((s, i, all) => `<span class="seg">${esc(s)}${i < all.length - 1 ? ' ·' : ''}</span>`).join(' ')}</p>` : ''}
       <p class="bio">${esc(a.bio)}</p>
       ${a.proof ? `<p class="proof">${a.proof.map(([t,u]) => `<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`).join(' · ')}</p>` : ''}
       <dl>

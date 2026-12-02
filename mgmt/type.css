@@ -24,7 +24,14 @@
 /* keyboard focus: visible ring on every link and button */
 a:focus-visible,button:focus-visible{outline:2px solid #efe9dc;outline-offset:4px;border-radius:2px}
 /* artist subtitle: lift copper to clear 4.5:1 on forest */
-.artist .who{filter:brightness(1.55)}
+.artist .who,.artist-page .who{color:var(--copper);filter:brightness(1.55)}
+/* each half of the subtitle stays whole, so when it needs two lines it breaks at the dot */
+.who .seg{display:inline-block;white-space:nowrap}
+/* on a phone the 11px label is easy to miss under the name: size it up there (desktop cards keep the one-line 11px) */
+@media (max-width:900px){.artist .who{font-size:13px;line-height:1.5}}
+/* the same subtitle sits under the name on each creator's own page */
+.artist-page h1{margin-bottom:14px}
+.artist-page .who{font-size:13px;line-height:1.5;margin:0 0 22px}
 /* hero contact line: one quiet, tappable way in */
 .hero-cta{margin-top:28px}
 .hero-cta a{display:inline-block;font-family:'Inter',Arial,sans-serif;font-weight:600;font-size:15px;letter-spacing:.04em;color:#efe9dc;text-decoration:none;border-bottom:1px solid rgba(239,233,220,.6);padding:6px 0}
