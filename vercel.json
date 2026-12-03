@@ -5,62 +5,62 @@
     {
       "source": "/florra-os",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/florra-records",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/bounty-sounds",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/redstring",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/management",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/content",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/campaigns",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/press",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/cucumbers",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/greenhouse",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/bandersnatch",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/cited",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/mckayla",
@@ -70,72 +70,72 @@
     {
       "source": "/bruce-flohr",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/capsule-01",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/florra-os.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/florra-records.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/bounty-sounds.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/redstring.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/management.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/content.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/campaigns.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/press.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/cucumbers.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/greenhouse.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/bandersnatch.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/cited.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/mckayla.html",
@@ -145,12 +145,12 @@
     {
       "source": "/bruce-flohr.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     },
     {
       "source": "/capsule-01.html",
       "destination": "/",
-      "permanent": false
+      "permanent": true
     }
   ],
   "headers": [
