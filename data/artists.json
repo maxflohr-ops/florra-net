@@ -155,6 +155,9 @@
     "sameAs": [
       "https://en.wikipedia.org/wiki/McKayla_Maroney",
       "https://twitch.tv/mckaylamaroney007",
+      "https://www.instagram.com/mckaylamaroney/",
+      "https://www.tiktok.com/@mckaylamaroney",
+      "https://x.com/McKaylaMaroney",
       "https://www.wikidata.org/wiki/Q241847"
     ],
     "aliases": [
@@ -165,6 +168,18 @@
       [
         "twitch",
         "https://twitch.tv/mckaylamaroney007"
+      ],
+      [
+        "instagram",
+        "https://www.instagram.com/mckaylamaroney/"
+      ],
+      [
+        "tiktok",
+        "https://www.tiktok.com/@mckaylamaroney"
+      ],
+      [
+        "x",
+        "https://x.com/McKaylaMaroney"
       ]
     ],
     "proof": [
